@@ -225,7 +225,7 @@ nav.tabs .in{max-width:640px;margin:0 auto;display:grid;grid-template-columns:re
     <h2>Booking<small>予約まとめ</small></h2>
     <div class="card"><h3>✈ 行き 12/31</h3>
       <div class="rows">
-        <div class="row"><div class="k">高松→那覇</div><div class="v"><b>ANA NH1621</b> 2人 <span class="status ok">予約済み</span><div class="small">高松 11:40 発 → 那覇 13:50 着（妹夫婦分は妹がキャンセル）</div></div></div>
+        <div class="row"><div class="k">高松→那覇</div><div class="v"><b>ANA NH1621</b> 2人 <span class="status ok">予約済み</span><div class="small">高松 11:40 発 → 那覇 13:50 着</div></div></div>
         <div class="row"><div class="k">羽田→那覇</div><div class="v"><b>JAL 913</b> 2人 <span class="status ok">予約済み</span><div class="small">羽田 10:30 発 → 那覇 13:30 着</div></div></div>
       </div>
     </div>
@@ -233,15 +233,15 @@ nav.tabs .in{max-width:640px;margin:0 auto;display:grid;grid-template-columns:re
     <div class="card"><h3>🏨 宿泊</h3>
       <div class="rows">
         <div class="row"><div class="k">12/31・1/1</div><div class="v"><a href="https://travel.rakuten.co.jp/HOTEL/30045/30045.html" target="_blank" rel="noopener">グランドメルキュール沖縄残波岬リゾート</a>（4名・2泊・スーペリアツイン・禁煙・夕朝食付） <span class="status ok">予約済み</span>
-          <div class="small">読谷村宇座1575・那覇空港から車で約70分<br>チェックイン 15〜18時（年末年始プラン）／チェックアウトは要確認。ザ・ラウンジ 13〜18時・20〜22時（利用条件は部屋タイプにより異なるため要確認）</div></div></div>
+          <div class="small">読谷村宇座1575・那覇空港から車で約70分<br>チェックイン 15〜18時（年末年始プラン）／チェックアウト 11:00<br>ザ・ラウンジ 13〜18時・20〜22時</div></div></div>
                 <div class="row"><div class="k">1/2</div><div class="v">ホテルアベスト那覇国際通り（4名・2室・1泊・素泊まり） <span class="status ok">予約済み</span>
-          <div class="small">チェックイン 1/2 ／ チェックアウト 1/3（時間は要確認）<br>支払いは現地決済<br>駐車場：要確認（レンタカーは1/3まで借りる）</div></div></div>
+          <div class="small">チェックイン 1/2 15:00〜 ／ チェックアウト 1/3 11:00<br>支払いは現地決済<br>ホテルに駐車場はないので、近くのコインパーキングを使う</div></div></div>
       </div>
     </div>
 
     <div class="card"><h3>🚗 レンタカー</h3>
       <div class="rows">
-        <div class="row"><div class="k">台数</div><div class="v">（日産レンタカー） <span class="status ok">予約済み</span><div class="small">車両：ルークス<br>受取：12/31 14:00 那覇空港第２店／返却：1/3 12:00 那覇空港第２店（3日まで延長済み）<br>運転する人：未定</div></div></div>
+        <div class="row"><div class="k">日産レンタカー</div><div class="v"><b>ルークス</b> 1台 <span class="status ok">予約済み</span><div class="small">受取 12/31 14:00 那覇空港第２店<br>返却 1/3 12:00 那覇空港第２店</div></div></div>
       </div>
     </div>
 
@@ -251,8 +251,8 @@ nav.tabs .in{max-width:640px;margin:0 auto;display:grid;grid-template-columns:re
 
     <div class="card"><h3>✈ 帰り 1/3</h3>
       <div class="rows">
-        <div class="row"><div class="k">那覇→高松</div><div class="v"><b>ANA NH1622</b> 人数要確認 <span class="status ok">予約済み</span><div class="small">那覇 14:40 発 → 高松 16:30 着</div></div></div>
-        <div class="row"><div class="k">那覇→羽田</div><div class="v"><b>JAL 988</b> 人数要確認 <span class="status ok">予約済み</span><div class="small">那覇 15:10 発 → 羽田 17:25 着</div></div></div>
+        <div class="row"><div class="k">那覇→高松</div><div class="v"><b>ANA NH1622</b> <span class="status ok">予約済み</span><div class="small">那覇 14:40 発 → 高松 16:30 着</div></div></div>
+        <div class="row"><div class="k">那覇→羽田</div><div class="v"><b>JAL 988</b> <span class="status ok">予約済み</span><div class="small">那覇 15:10 発 → 羽田 17:25 着</div></div></div>
       </div>
     </div>
 
@@ -299,10 +299,10 @@ const DAYS = [
    items:[
     ["朝","ホテルのレストランで朝ごはん","ホテルのレストラン（6:30〜10:00・最終入場9:30）。10:00〜元日エイサー、10:30〜振る舞い泡盛（ともにプールサイド）",["zanpa"]],
     ["11:00頃","残波岬を出発","美ら海水族館へ向かいます",["zanpa"]],
-    ["12:00頃","道の駅許田で昼ごはんを買う","やんばる物産センター。フードコートや惣菜を買って、水族館で食べる。年末年始は8:30〜17:00の短縮営業（要確認）",["kyoda"]],
-    ["13:00頃",`${L("美ら海水族館","https://churaumi.okinawa/guide/hour/")}`,"ジンベエザメが泳ぐ大水槽「黒潮の海」は圧巻。4時間ほど見て回る想定。<br>8:30〜18:30（入館17:30まで）",["chura"]],
+    ["12:00頃","道の駅許田で昼ごはんを買う","やんばる物産センター。フードコートや惣菜を買って、水族館で食べる。年末年始は8:30〜17:00の短縮営業",["kyoda"]],
+    ["13:00頃",`${L("美ら海水族館","https://churaumi.okinawa/guide/hour/")}`,"ジンベエザメが泳ぐ大水槽「黒潮の海」は圧巻。4時間ほどゆっくり見て回る。<br>8:30〜18:30（入館17:30まで）",["chura"]],
     ["17:00頃","残波岬へ戻る","夕方に出発。ホテルでゆっくり",["zanpa"]],
-    ["夜","ホテルで夕食","食事込みのプランなら、ホテルの夕食",["zanpa"]]
+    ["夜","ホテルで夕食","ホテルのビュッフェ（プランに含まれる）",["zanpa"]]
    ]},
 { id:"d3", label:"1/2", date:"2027-01-02", dow:"土", color:"var(--d3)", title:"首里城から、おきなわワールドへ",
    lead:"朝は残波岬から首里城へ。11時の正殿見学のあと、おきなわワールドでゆっくり過ごして、夕方は国際通りのホテルへ。",
@@ -311,15 +311,15 @@ const DAYS = [
     ["11:00〜11:29",`${L("首里城公園","https://oki-park.jp/shurijo/")}（正殿内観覧券付き入場）`,"予約の時間に合わせて入場。<br>有料区域 8:30〜18:00（入場17:30まで）・那覇市首里金城町1-2",["shuri"]],
     ["12:30頃","首里の街で昼ご飯","沖縄そばやジューシーのお店が多いエリア"],
     ["14:00頃",`${L("おきなわワールド","https://www.gyokusendo.co.jp/okinawaworld/")}`,"玉泉洞（鍾乳洞）、スーパーエイサー（14:30）、琉球ガラス作り。首里から車で約40分。<br>9:00〜17:30（入園16:00まで）。玉泉洞の階段の有無は電話で確認",["world"]],
-    ["16:00頃",`${L("ホテルアベスト那覇国際通り","https://www.google.com/maps/search/?api=1&query=%E3%83%9B%E3%83%86%E3%83%AB%E3%82%A2%E3%83%99%E3%82%B9%E3%83%88%E9%82%A3%E8%A6%87%E5%9B%BD%E9%9A%9B%E9%80%9A%E3%82%8A")}にチェックイン`,"素泊まり・2部屋。駐車場の有無を確認（レンタカーは1/3まで借りる）",["naha"]],
+    ["16:00頃",`${L("ホテルアベスト那覇国際通り","https://www.google.com/maps/search/?api=1&query=%E3%83%9B%E3%83%86%E3%83%AB%E3%82%A2%E3%83%99%E3%82%B9%E3%83%88%E9%82%A3%E8%A6%87%E5%9B%BD%E9%9A%9B%E9%80%9A%E3%82%8A")}にチェックイン`,"素泊まり・2部屋。ホテルに駐車場はないので、近くのコインパーキングに停める",["naha"]],
     ["夕方〜","街歩き・夕食",`国際通りで夕食。ホテルから歩いて行ける店へ`]
    ]},
  { id:"d4", label:"1/3", date:"2027-01-03", dow:"日", color:"var(--d4)", title:"最終日・平和祈念公園から空港へ",
    lead:"朝はチェックアウトしてすぐ出発し、途中の道の駅いとまんで朝ごはん。平和祈念公園とひめゆりの塔を回ってから、レンタカーを返して空港へ向かいます。",
    items:[
     ["8:30","チェックアウトして出発","素泊まりなので、朝ごはんは移動の途中で。荷物は車に積んでおく",["naha"]],
-    ["9:00頃","道の駅いとまんで朝ごはん","レストランや軽食がある道の駅。通常は9:00開店。年始の営業と朝食の有無は要確認（098-987-1277）。開いていなければコンビニで",["itoman"]],
-    ["10:00頃",`${L("平和祈念公園","https://heiwa-irei-okinawa.jp/")}・${L("ひめゆりの塔","https://www.himeyuri.or.jp/")}`,"海を望む「平和の礎」で、沖縄の歴史に静かに触れる時間。ひめゆりの塔は車で約10分。開館時間は要確認",["heiwa","himeyuri"]],
+    ["9:00頃",`${L("道の駅いとまん","https://www.city.itoman.lg.jp/site/kankou-navi/1814.html")}で朝ごはん`,"レストランや軽食がある道の駅。9:00開店。年始は営業時間が変わることもあるので、開いていなければコンビニで",["itoman"]],
+    ["10:00頃",`${L("平和祈念公園","https://heiwa-irei-okinawa.jp/")}・${L("ひめゆりの塔","https://www.himeyuri.or.jp/")}`,"海を望む「平和の礎」で、沖縄の歴史に静かに触れる時間。公園は自由に入れます（県の平和祈念資料館は1/3まで休館）。ひめゆりの塔は車で約10分、ひめゆり平和祈念資料館は9:00〜17:25（年中無休）",["heiwa","himeyuri"]],
     ["12:00頃","那覇空港へ、レンタカーを返す","11:20頃に平和祈念公園を出発（車で約40分）。12時に返却して、空港でお昼ごはん",["air"]],
     ["14:40〜","帰りの便","高松組 14:40発→16:30着／羽田組 15:10発→17:25着"]
    ]}
@@ -328,7 +328,7 @@ const DAYS = [
 /* 移動の目安（予定の順番: [手段, 時間]）。年末年始の道路状況で変わります */
 const MOVES = {
  d1:{1:["🚗","那覇空港から車で約70分"]},
- d2:{1:["🚗","残波岬から道の駅許田まで車で約1時間"],3:["🚗","道の駅許田から美ら海水族館まで車で約40分"],4:["🚗","美ら海水族館から残波岬まで車で約1時間"]},
+ d2:{2:["🚗","ホテルから道の駅許田まで車で約1時間"],3:["🚗","道の駅許田から美ら海水族館まで車で約40分"],4:["🚗","美ら海水族館からホテルまで車で約1時間"]},
  d3:{1:["🚗","残波岬から車で約70分"],3:["🚗","首里から車で約40分"],4:["🚗","おきなわワールドから車で約50分"]},
  d4:{1:["🚗","ホテルから車で約30分"],2:["🚗","道の駅いとまんから車で約15分（ひめゆりの塔へは約10分）"],3:["🚗","平和祈念公園から車で約40分"]}
 };
@@ -487,16 +487,12 @@ fillMemos(document.getElementById("v-book"));
 /* kind: book=予約すると「その他」に予約済みとして出る / decide=決めること・確認すること
    bk: 「その他」に出すときの名前 */
 const TODOS = [
- {id:"zanpa", kind:"book", when:"12/31", bk:"残波岬リゾート 12/31・1/1（4名）", title:"残波岬リゾートを予約済み（12/31・1/1の2泊）",
-  note:"スーペリアツイン・禁煙、4名、夕朝食付。チェックインは15〜18時。チェックアウト時間は要確認"},
- {id:"car", kind:"decide", when:"早めに", title:"運転する人を決める", note:"レンタカーは1/3 12時返却で延長済み。運転する人を決めておく"},
+ {id:"car", kind:"decide", when:"早めに", title:"運転する人を決める", note:""},
  {id:"nenkoshi", kind:"decide", when:"12/31", title:"残波岬の年越しイベントを確認する", note:"予定：22:30 年越しそば、23:30 ライブ、24:00 花火。予約が要るかと、食事込みプランの夕食の扱いを確認"},
  {id:"shuri", kind:"book", when:"1/2", bk:"1/2 首里城 正殿内観覧券（11:00）", title:"1/2 首里城の正殿内観覧券を購入済み", note:"購入済み（1/2 11:00〜11:29入場）。チケットのQRはメールに届いている"},
  {id:"chura", kind:"book", when:"1/1", bk:"美ら海水族館 チケット", title:"美ら海水族館のチケットを先に買う", note:"元日は混むので、Webで買っておくと窓口に並ばずに入れる"},
  {id:"cake", kind:"book", when:"誕生日会", bk:"ののかの誕生日ケーキ", title:"ののかの誕生日会の日を決めて、ケーキを予約", note:"日にちは検討中。残波岬でお祝いできるかも確認"},
  {id:"din0102", kind:"book", when:"1/2", bk:"1/2 晩ご飯", title:"1/2の晩ご飯をレストランで食べるなら予約する", note:"国際通りの夕食（ホテルから歩いて行ける店）"},
- {id:"aveparking", kind:"decide", when:"1/2", title:"1/2 ホテルアベストの駐車場を確認する", note:"レンタカーを1/3まで借りるので、駐車場の有無・料金・チェックイン時間を確認"},
- {id:"heiwa", kind:"decide", when:"1/3", title:"平和祈念公園・ひめゆりの開館時間を確認する", note:"9時頃に入れるか。ひめゆりの塔の見学時間も確認"}
 ];
 
 /* 保存先：Claude のデータベース（db）。書き込みは「編集者」だけ。
