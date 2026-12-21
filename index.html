@@ -347,7 +347,7 @@ const IDEAS = {
 const P = {
  air:["那覇空港",26.206,127.651,"那覇空港",-1],
  shuri:["首里城",26.217,127.719,"首里城公園",1],
- zanpa:["残波岬リゾート",26.41,127.70,"グランドメルキュール沖縄残波岬リゾート",1],
+ zanpa:["グランドメルキュールホテル",26.41,127.70,"グランドメルキュール沖縄残波岬リゾート",1],
  ryukyu:["琉球村",26.409,127.736,"琉球村",-1],
  kyoda:["道の駅許田",26.52,127.96,"道の駅許田 やんばる物産センター",1],
  chura:["美ら海水族館",26.694,127.878,"沖縄美ら海水族館",-1],
@@ -356,11 +356,11 @@ const P = {
  world:["おきなわワールド",26.141,127.749,"おきなわワールド",1],
  heiwa:["平和祈念公園",26.096,127.726,"平和祈念公園",1],
  himeyuri:["ひめゆりの塔",26.102,127.680,"ひめゆりの塔",-1],
- naha:["那覇のホテル",26.2144,127.6786,"ホテルアベスト那覇国際通り",1],
+ naha:["ホテルアベスト那覇国際通り",26.2144,127.6786,"ホテルアベスト那覇国際通り",1],
  tsuboya:["壺屋",26.212,127.692,"壺屋やちむん通り",1]
 };
 /* 日ごとの地名の向きの上書き（[向き, 上下のずれ]）。近い地点の地名が重ならないように */
-const LABEL_OV = { d4:{ naha:[-1,-1.1], tsuboya:[1,0.9] } };
+const LABEL_OV = { d3:{ naha:[-1,0] }, d4:{ naha:[1,0], tsuboya:[1,0.9] } };
 const ROUTES = {
  d1:["air","zanpa"],
  d2:["zanpa","kyoda","chura","zanpa"],
@@ -378,7 +378,10 @@ function dayMap(id){
   const ov = LABEL_OV[id]||{};
   const side = keys.map(k=>(ov[k]||[P[k][4]])[0]);
   // 地名の文字の大きさを画面幅の1/26に固定し、地名がはみ出さない幅を求める
-  const K=26, spanY=Math.max(...ys)-Math.min(...ys);
+  const spanY=Math.max(...ys)-Math.min(...ys);
+  // 地名が長い日は文字を小さくして、左右の地名が地図の幅の7割に収まるようにする（大きくなりすぎて崩れるのを防ぐ）
+  const nL=Math.max(0,...keys.map((k,i)=>side[i]<0?P[k][0].length+1.6:0)), nR=Math.max(0,...keys.map((k,i)=>side[i]>0?P[k][0].length+1.6:0));
+  const K=Math.max(26,(nL+nR+2)/0.7);
   let lo=Infinity, hi=-Infinity, wl=Infinity, wr=-Infinity;   // wl/wr: 地名の長さ（文字幅=w/K）
   keys.forEach((k,i)=>{ const n=P[k][0].length+1.6;
     lo=Math.min(lo,xs[i]); hi=Math.max(hi,xs[i]);
