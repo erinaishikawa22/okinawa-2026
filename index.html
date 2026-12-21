@@ -234,7 +234,7 @@ nav.tabs .in{max-width:640px;margin:0 auto;display:grid;grid-template-columns:re
       <div class="rows">
         <div class="row"><div class="k">12/31・1/1</div><div class="v"><a href="https://travel.rakuten.co.jp/HOTEL/30045/30045.html" target="_blank" rel="noopener">グランドメルキュール沖縄残波岬リゾート</a>（4名・2泊・食事込み） <span class="status tbd">予約前</span>
           <div class="small">読谷村宇座1575・那覇空港から車で約70分<br>チェックイン・チェックアウト時間は要確認。ラウンジは無料（15〜18時、21〜23時）</div></div></div>
-        <div class="row"><div class="k">1/2</div><div class="v"><a href="https://www.royalparkhotels.co.jp/ic/naha/" target="_blank" rel="noopener">ザ ロイヤルパークホテル アイコニック 那覇</a> <span class="status ng" id="hotel-status">重複あり</span>
+        <div class="row"><div class="k">1/2</div><div class="v"><a href="https://www.royalparkhotels.co.jp/ic/naha/" target="_blank" rel="noopener">ザ ロイヤルパークホテル アイコニック 那覇</a> <span class="status ok" id="hotel-status">整理済み</span>
           <div class="small">那覇市久茂地1-11-1 琉球銀行本店ビル7F・<a href="https://www.google.com/maps/search/?api=1&query=%E3%82%B6%20%E3%83%AD%E3%82%A4%E3%83%A4%E3%83%AB%E3%83%91%E3%83%BC%E3%82%AF%E3%83%9B%E3%83%86%E3%83%AB%20%E3%82%A2%E3%82%A4%E3%82%B3%E3%83%8B%E3%83%83%E3%82%AF%20%E9%82%A3%E8%A6%87" target="_blank" rel="noopener">地図</a><br>
           チェックイン 15:00／チェックアウト 11:00<br>
           エグゼクティブラウンジ（7F）：11:00〜17:00 軽食、17:00〜21:00 カクテルタイム。朝食 7:00〜10:00<br>
@@ -486,7 +486,7 @@ fillMemos(document.getElementById("v-book"));
 /* kind: book=予約すると「その他」に予約済みとして出る / decide=決めること・確認すること
    bk: 「その他」に出すときの名前 */
 const TODOS = [
- {id:"hotel", kind:"decide", when:"早めに", title:"ロイヤルパーク（1/2）の重複予約を整理する",
+ {id:"hotel", kind:"decide", when:"早めに", title:"ロイヤルパーク（1/2）の重複予約を整理した",
   note:"4人なのでエグゼクティブ（3名＋2名）で足りるか確認。ゆうか（妹）のスーペリアツイン3室はキャンセル（キャンセル料の発生日を先に確認）"},
  {id:"zanpa", kind:"book", when:"12/31", bk:"残波岬リゾート 12/31・1/1（4名）", title:"残波岬リゾートを予約する（12/31・1/1の2泊）",
   note:"食事込みプラン。チェックイン・チェックアウト時間を確認"},
